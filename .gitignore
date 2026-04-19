@@ -1,0 +1,16 @@
+# Secrets
+**/appsettings.Development.json
+**/appsettings.*.json
+!**/appsettings.json
+
+# Build outputs
+**/bin/
+**/obj/
+
+# VS / Rider
+.vs/
+.idea/
+*.user
+
+# OS
+.DS_Store
